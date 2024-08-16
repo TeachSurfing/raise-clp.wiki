@@ -5,7 +5,7 @@ In this document, the "Administrator" is responsible for the technical setup and
 2. Configuring Paperform, where the questionnaire is implemented.
 3. Deploying and setting up the Custom Learning Planner Tool (CLP Tool) for rule mapping.
 
-Detailed instructions for these tasks are provided in 3 steps in 3 wiki pages
+Detailed instructions for these tasks are provided in 3 steps in 4 wiki pages [Requirement - Deploy CLP Tool](https://github.com/TeachSurfing/raise-clp/wiki/02:-Technical-Overview#requirement---deploy-clp-tool), 
 [Step 1 Setup Paperform](https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-1:-Setup-Paperform),
 [Step 2 Setup Wordpress/Learnpress](https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-2:-Setup-Wordpress-Learnpress), and 
 [Step 3 Setup CLP Tool](https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-3:-Setup-CLP-Tool)
