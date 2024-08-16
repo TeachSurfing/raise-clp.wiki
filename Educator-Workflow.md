@@ -34,3 +34,44 @@ Here is an example of a Questions to Rules Mapping table for our example course:
 
 By following these steps, you will efficiently create a custom planner questionnaire tailored to your course requirements.
 
+# Step 3: Create your learning planner in CLP Tool
+In this step, you will set up your learning planner within the CLP Tool. This involves logging in, viewing your course structure, and building queries to define which course units should be optional based on the rules you set. Follow these steps to ensure a smooth and effective setup.
+1. Login to CLP Tool: 
+    * Access the CLP tool and select your "Learning Planner" prepared by your Administrator as per the "[CLP Tool Technical Setup - Administrator's Guide.](https://docs.google.com/document/d/1vyKJlg2J8RaO1CpFdnSAkDhAJqbJXk5Fbdz7UClzZxA/edit)"
+    <kbd>![educator-workfow-step-3-1](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/educator-workfow-step-3-1.png)</kbd>
+
+2. View Course Structure:
+    * The chapters and units of the connected course will be displayed on the left.
+    * Select each unit and specify rules to mark it as optional based on conditions you set.
+    <kbd>![educator-workfow-step-3-2](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/educator-workfow-step-3-2.png)</kbd>
+
+3. Build Queries:
+    * Create a Group of Rules:
+        * Select a unit (e.g., Chapter A) and click the "+GROUP" button in the "Build your Query" section to create a group of rules.
+        * A "Group" allows you to combine multiple questions to decide if a unit should be optional.
+    * Define Group Conditions:
+        * Use AND if all rules must be true to hide the unit.
+        * Use OR if any one rule can be true to hide the unit.
+    * Set Rules:
+        * Each group has three columns:
+            * First Column: Choose a question from the Paperform questions.
+            <kbd>![educator-workfow-step-3-3](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/educator-workfow-step-3-3.png)</kbd>
+            * Middle Column: Define the condition for the student's answers.
+            * Third Column: Enter the expected correct answer. For multiple choice questions, this will be pre-listed from Paperform.
+    * After selecting a question, define the relevant conditions and expected answers. 
+
+Consider these hints when setting up your rules for question types Matrix, Sorting and Multiple Choice:
+* Matrix Questions: Input the indices of correct answers, separated by commas. Example for a 3x3 matrix: Correct indices: 2,1,3
+* Sorting Questions: Enter the correct order of options, each on a new line. Example:
+            Option B
+            Option A
+            Option C
+* Multiple Choice Questions: For multiple selections, create several rules combined with AND to ensure all values are chosen.
+
+By following these simplified steps, you can effectively create and manage your learning planner in the CLP tool, making the learning experience more personalized and effective for your students.
+
+
+
+
+
+
