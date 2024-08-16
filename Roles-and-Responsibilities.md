@@ -1,3 +1,5 @@
+<link rel="stylesheet" type="text/css" href="https://raw.githubusercontent.com/TeachSurfing/raise-clp/main/wiki-images/custom.css">
+
 # Roles and Responsibilities in the CLP Tool
 ## Role of the Administrator
 In this document, the "Administrator" is responsible for the technical setup and integration of the three systems required for deploying the online learning platform. The Administrator's duties include:
