@@ -15,6 +15,8 @@ In this document, "Educators" refers to teachers or educational coaches in onlin
 2. Define the questions and rules, and implement them in Paperform.
 3. Create a Learning Planner in the Custom Learning Planner Tool (CLP Tool).
 
+![Educator Journey](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/Educator-workflow.png)
+
 
 
 
