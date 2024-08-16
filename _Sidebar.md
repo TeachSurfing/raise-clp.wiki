@@ -1,4 +1,4 @@
-# My menu
+# Table of Contents
 ## [How It Works][home]
 ## [Roles & Responsibilities][Roles-and-Responsibilities]
 ## [Technical Overview][techdocs]
