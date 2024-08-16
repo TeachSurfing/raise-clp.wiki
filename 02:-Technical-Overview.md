@@ -12,3 +12,6 @@ In order to collect information about the previous knowledge of the participants
 
 ## Online Course (LearnPress)
 [Learnpress](https://thimpress.com/learnpress/) is a Wordpress-based Learning Management System plugin which contains the online course. This service both generates input for the Core Service, because it provides the Chapters and Units existing in the course. After a student finishes the questionnaire it will show the recommendations derived from their answer in the course.
+
+# Requirement - Deploy CLP Tool
+Before you start with the technical setup, follow the instructions on [GitHub](https://github.com/TeachSurfing/raise-clp) to deploy your CLP Tool. Once the CLP Tool is running on your domain, you will be able to access the CLP Tool from your defined domain.
