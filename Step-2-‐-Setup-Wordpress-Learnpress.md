@@ -1,7 +1,6 @@
 # Step 2 - Setup Wordpress/Learnpress
 1. Create a Wordpress instance and install learnpress
 2. Create a new course by clicking the "Add New" button. Once you have created a new course, the instructor can begin creating the course structure and content with the help of [CLP Tool Handbook - Educator Guide](https://docs.google.com/document/d/18Xhye24YIlAHGWjtl9IdIn3HqHXvdE-KifOL0yEhpts/edit).
-
 ![setup-wordpress-step-2](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/setup-wordpress-step-2.png)
 
 3. Click "Edit" on the course.
@@ -10,14 +9,14 @@
 
 5. To set up the CLP Tool, you need to install and activate the following plugins:
 * Paperform Plugin: 
-* * This plugin is required to link and embed your Paperform forms in WordPress.
-* * [Download Paperform Plugin](https://wordpress.org/plugins/paperform-form-builder/)
+  * This plugin is required to link and embed your Paperform forms in WordPress.
+  * [Download Paperform Plugin](https://wordpress.org/plugins/paperform-form-builder/)
 * Redirect Button with User Details:
-* * Developed by the Center of Social Innovation Cyprus (CSICY), this plugin integrates with Paperform to include user information in the questionnaire redirect URL.
-* * [Download Redirect Button with User Details V.1.0](https://drive.google.com/file/d/1AcG4wHijEXK42rVVKEOI_b-f4AV--MuS/view?usp=drive_link)
+  * Developed by the Center of Social Innovation Cyprus (CSICY), this plugin integrates with Paperform to include user information in the questionnaire redirect URL.
+  * [Download Redirect Button with User Details V.1.0](https://drive.google.com/file/d/1AcG4wHijEXK42rVVKEOI_b-f4AV--MuS/view?usp=drive_link)
 * LearnPress - Lesson Recommendations:
-* * Also developed by CSICY, this plugin integrates with the CLP Tool to store and display the Custom Learning Plan, by marking the optional units of the course for the user.
-* * Download LearnPress - Lesson Recommendations V.4.1.1
+  * Also developed by CSICY, this plugin integrates with the CLP Tool to store and display the Custom Learning Plan, by marking the optional units of the course for the user.
+  * Download LearnPress - Lesson Recommendations V.4.1.1
 
 6. Install Astra Theme:
 Download and install the [Astra theme](https://wpastra.com/) from the WordPress repository.
@@ -25,26 +24,26 @@ Download and install the [Astra theme](https://wpastra.com/) from the WordPress 
 7. Install Astra Child Theme:
 Download and install the [Astra Child theme](https://drive.google.com/file/d/12ybG2u1ZhYbVw2G49rS_DzBRiTvpXmA6/view?usp=drive_link) developed by the Center of Social Innovation Cyprus (CSICY). This Child Theme includes a custom code snippet to handle lesson recommendations for users.
 The theme is adding the code snippet shown below to the `astra-child\learnpress\loop\single-course\loop-section-item.php` file:
+```php
+// User Recommendation changes START
+global $wpdb;
 
-`// User Recommendation changes START`
-`global $wpdb;`
+// Prepare the query to retrieve the lesson recommendations for the current user
+$query = $wpdb->prepare(
+    "
+    SELECT *
+    FROM {$wpdb->prefix}learnpress_user_lesson_recommendations
+    WHERE user_id = %d AND lesson_id = %d and optional = %d",
+    get_current_user_id(), (int)$course_item->get_id(), 1
+);
 
-`// Prepare the query to retrieve the lesson recommendations for the current user`
-`$query = $wpdb->prepare(`
-    `"`
-    `SELECT *`
-    `FROM {$wpdb->prefix}learnpress_user_lesson_recommendations`
-    `WHERE user_id = %d AND lesson_id = %d and optional = %d",`
-    `get_current_user_id(), (int)$course_item->get_id(), 1`
-`);`
+// Execute the query
+$queryres = $wpdb->get_results($query);
 
-`// Execute the query`
-`$queryres = $wpdb->get_results($query);`
+// if sizeof($queryres) == 1 then the course is optional so the item-optional class will be appended to span.item-name
 
-`// if sizeof($queryres) == 1 then the course is optional so the item-optional class will be appended to span.item-name`
-
-`// User Recommendation changes END`
-
+// User Recommendation changes END
+```
 Ensure that both the Astra theme and the custom Astra Child Theme are installed and activated to enable the lesson recommendation functionality within the CLP Tool.
 
 8. Create a page named “Questionnaire Demo”
