@@ -1,4 +1,4 @@
-Before diving into the Educator Journey, it's important to ensure that all technical prerequisites are met. Administrators need to follow the technical guidelines to set up the necessary tools for educators. This includes configuring Paperform, LearnPress/WordPress, and the Custom Learning Planner (CLP) tool application. Detailed instructions for the technical setup and preparation are provided in the document titled ["CLP Tool Technical Setup - Administrator's Guide](https://docs.google.com/document/d/1vyKJlg2J8RaO1CpFdnSAkDhAJqbJXk5Fbdz7UClzZxA/edit)."
+Before diving into the Educator Journey, it's important to ensure that all technical prerequisites are met. Administrators need to follow the technical guidelines to set up the necessary tools for educators. This includes configuring Paperform, LearnPress/WordPress, and the Custom Learning Planner (CLP) tool application. Detailed instructions for the technical setup and preparation are provided in the Administrator Workflow section of this wiki.
 
 # Step 1: Create an online course
 Welcome to the first step of using the Custom Learning Planner tool designed for educators. As an educator, you might have already designed your e-learning course content. However, if you're looking for additional inspiration and insights on creating brain-stimulating online learning courses, we have some valuable resources to recommend.
@@ -29,7 +29,7 @@ Here is an example of a Questions to Rules Mapping table for our example course:
 
 3. Implement Your Questions Using Paperform:
     * Login to Paperform: Use your credentials to access the Paperform account.
-    * Access the Survey: Open the survey which was set up by the Administrator by following the instructions in the "[CLP Tool Technical Setup - Administrator's Guide](https://docs.google.com/document/d/1vyKJlg2J8RaO1CpFdnSAkDhAJqbJXk5Fbdz7UClzZxA/edit)" (Setup Paperform section).
+    * Access the Survey: Open the survey which was set up by the Administrator by following the instructions in the "[Step 1: Setup Paperform](https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-1:-Setup-Paperform)".
     * Start Implementing: Begin inputting your questions and logic into the Paperform survey.
 
 By following these steps, you will efficiently create a custom planner questionnaire tailored to your course requirements.
@@ -37,7 +37,7 @@ By following these steps, you will efficiently create a custom planner questionn
 # Step 3: Create your learning planner in CLP Tool
 In this step, you will set up your learning planner within the CLP Tool. This involves logging in, viewing your course structure, and building queries to define which course units should be optional based on the rules you set. Follow these steps to ensure a smooth and effective setup.
 1. Login to CLP Tool: 
-    * Access the CLP tool and select your "Learning Planner" prepared by your Administrator as per the "[CLP Tool Technical Setup - Administrator's Guide.](https://docs.google.com/document/d/1vyKJlg2J8RaO1CpFdnSAkDhAJqbJXk5Fbdz7UClzZxA/edit)"
+    * Access the CLP tool and select your "Learning Planner" prepared by your Administrator as per the "[Step 3: Setup CLP Tool](https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-3:-Setup-CLP-Tool)"
     <kbd>![educator-workfow-step-3-1](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/educator-workfow-step-3-1.png)</kbd>
 
 2. View Course Structure:
