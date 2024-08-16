@@ -17,6 +17,6 @@ In this document, "Educators" refers to teachers or educational coaches in onlin
 
 ![Educator Journey](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/Educator-workflow.png)
 
-
+These steps are further explained in the ["User Journey - Educational Coach](https://docs.google.com/document/d/18Xhye24YIlAHGWjtl9IdIn3HqHXvdE-KifOL0yEhpts/edit#heading=h.hmmaosuzuw63)" section.
 
 
