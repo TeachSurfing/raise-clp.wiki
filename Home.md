@@ -1,3 +1,5 @@
+<link rel="stylesheet" type="text/css" href="https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/custom.css">
+
 # About The Project
 The Custom Learning Planner Tool (CLP Tool) is an open source software developed within the EU Erasmus+ program "Young Refugees AI Student Empowerment Program". Born out of the need to improve the personalization of online courses for learners, this tool enables educators to digitize and automate their educational coaching activities. By collecting and analyzing user data, it takes the first steps towards building an AI-based decision-making system to personalize the learning experience.
 
