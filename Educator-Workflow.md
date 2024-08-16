@@ -74,5 +74,17 @@ By following these simplified steps, you can effectively create and manage your 
 Let's take a look at our example rule mapping for the course on “Social media marketing for event promotion”, and elaborate how we implement each of the rules in the CLP tool:
 
 Chapter A rule mapping:
+  | Connection | INPUT/question | RULES | Question Type
+-- | -- | -- | -- | --
+1 | Chapter A | Are you familiar with platforms like Instagram, Facebook, Twitter or TikTok? | If ranked >= 4 🡪 The person can skip Chapter AIf rank < 4 🡪 The person can't skip Unit Chapter A | RANKING 1-5
 
+Chapter A rule mapping implementation in CLP Tool:
+<kbd>![educator-workfow-example-chapter-a-rule-mapping](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/educator-workfow-example-chapter-a-rule-mapping.png)</kbd>
 
+Chapter B rule mapping:
+  | Connection | INPUT/question | RULES | Question Type
+-- | -- | -- | -- | --
+2 | Chapter B | But do you know what promotion is, and how to promote events like your workshop? | If the person answered No –> you can't skip Chapter BIf the person answered Yes 🡪 show question Chapter B | YES/NO
+2.1 | Chapter B | Show me that you also know how to create promotion for your workshop! Which of the following strategies are recommended for creating a promotions plan for your workshop, according to the provided text?Focusing solely on one online channel to maximise visibility.Creating event pages only on LinkedIn and Facebook.Considering appropriate websites and social media platforms aligned with objectives.Planning promotion efforts just a week before the workshop. | If the person answers the question correctly (by selecting C) 🡪 you can skip Chapter BIf the person answered the question wrong 🡪  you can't skip Chapter B | MULTIPLE CHOICE
+Chapter B rule mapping implementation in CLP Tool:
+<kbd>![educator-workfow-example-chapter-b-1-rule-mapping](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/educator-workfow-example-chapter-b-1-rule-mapping.png)</kbd>
