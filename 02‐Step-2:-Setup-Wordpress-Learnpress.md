@@ -1,5 +1,5 @@
 1. Create a Wordpress instance and install learnpress
-2. Create a new course by clicking the "Add New" button. Once you have created a new course, the instructor can begin creating the course structure and content with the help of [CLP Tool Handbook - Educator Guide](https://docs.google.com/document/d/18Xhye24YIlAHGWjtl9IdIn3HqHXvdE-KifOL0yEhpts/edit).
+2. Create a new course by clicking the "Add New" button. Once you have created a new course, the instructor can begin creating the course structure and content following the guidelines at [Educators Workflow](https://github.com/TeachSurfing/raise-clp/wiki/03:-Educator-Workflow).
 <kbd>![setup-wordpress-step-2](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/setup-wordpress-step-2.png)</kbd>
 
 3. Click "Edit" on the course.
