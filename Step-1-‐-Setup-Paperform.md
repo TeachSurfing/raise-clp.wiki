@@ -1,7 +1,7 @@
-# Step 1 - Deploy CLP Tool
+# Requirement - Deploy CLP Tool
 Follow the instructions on [GitHub](https://github.com/TeachSurfing/raise-clp) to deploy your CLP Tool. Once the CLP Tool is running on your domain, you will be able to access the CLP Tool from your defined domain.
 
-# Step 2 - Setup Paperform
+# Step 1 - Setup Paperform
 1. Create a free trial account with Paperform (no credit card required)
 2. Log in to your account from the top right corner and select "Account Settings". 
 
@@ -28,6 +28,7 @@ Follow the instructions on [GitHub](https://github.com/TeachSurfing/raise-clp) t
 
 <kbd>![setup-paperform-step-8](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/setup-paperform-step-8.png)</kbd>
 
+After the Administrator sets up the questionnaire, the Educator can start adding their questions following the guidance provided in Once the administrator has set up the questionnaire, the educator can begin adding questions, following the instructions in the [CLP Tool Handbook - Educator Guide](https://docs.google.com/document/d/18Xhye24YIlAHGWjtl9IdIn3HqHXvdE-KifOL0yEhpts/edit).
 
 
 
