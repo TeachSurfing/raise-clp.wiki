@@ -29,3 +29,5 @@ In this document, "Students" are the end users of the Custom Learning Plan. The 
 4. Receive an Email with the Custom Learning Plan: Students receive an email detailing their personalized educational pathway, confirming the tailored structure and objectives.
 
 ![Student Journey](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/Learner-workflow.png)
+
+These steps are explained in the [User Journey - Student](https://docs.google.com/document/d/18Xhye24YIlAHGWjtl9IdIn3HqHXvdE-KifOL0yEhpts/edit#heading=h.rjrk8voo0vs3) section.
