@@ -20,11 +20,11 @@
 
 7. Click on the "After Submission" tab at the top of the page. In the "Emails" section we recommend that you add the email address of the instructor so that he/she will be notified every time the questionnaire is filled out. 
 
-8. In the Integrations & Webhook section, add the CLP Tool URL. This URL directs the Paperform to submit the questionnaire results to the CLP Tool: https://<your-CLP-Tool-domain>/submission
+8. In the Integrations & Webhook section, add the CLP Tool URL. This URL directs the Paperform to submit the questionnaire results to the CLP Tool: `https://<your-CLP-Tool-domain>/submission`
 
 <kbd>![setup-paperform-step-8](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/setup-paperform-step-8.png)</kbd>
 
-After the Administrator sets up the questionnaire, the Educator can start adding their questions following the guidance provided in Once the administrator has set up the questionnaire, the educator can begin adding questions, following the instructions in the [CLP Tool Handbook - Educator Guide](https://github.com/TeachSurfing/raise-clp/wiki/01:-Roles-and-Responsibilities#role-of-the-educators).
+After the Administrator sets up the questionnaire, the Educator can start adding their questions following the guidance provided in Once the administrator has set up the questionnaire, the educator can begin adding questions, following the instructions in the [Educator Workflow](https://github.com/TeachSurfing/raise-clp/wiki/03:-Educator-Workflow) section.
 
 
 
