@@ -1,0 +1,2 @@
+# Requirement - Deploy CLP Tool
+Follow the instructions on [GitHub](https://github.com/TeachSurfing/raise-clp) to deploy your CLP Tool. Once the CLP Tool is running on your domain, you will be able to access the CLP Tool from your defined domain.
