@@ -12,16 +12,16 @@
   * [Download Paperform Plugin](https://wordpress.org/plugins/paperform-form-builder/)
 * Redirect Button with User Details:
   * Developed by the Center of Social Innovation Cyprus (CSICY), this plugin integrates with Paperform to include user information in the questionnaire redirect URL.
-  * [Download Redirect Button with User Details V.1.0](https://drive.google.com/file/d/1AcG4wHijEXK42rVVKEOI_b-f4AV--MuS/view?usp=drive_link)
+  * [Download Redirect Button with User Details V.1.0](https://github.com/TeachSurfing/raise-clp/blob/main/wordpress-plugins/redirect_button_user_details.zip)
 * LearnPress - Lesson Recommendations:
   * Also developed by CSICY, this plugin integrates with the CLP Tool to store and display the Custom Learning Plan, by marking the optional units of the course for the user.
-  * Download LearnPress - Lesson Recommendations V.4.1.1
+  * [Download LearnPress - Lesson Recommendations V.4.1.1](https://github.com/TeachSurfing/raise-clp/blob/main/wordpress-plugins/learnpress-lesson-recommendations.zip)
 
 6. Install Astra Theme:
 Download and install the [Astra theme](https://wpastra.com/) from the WordPress repository.
 
 7. Install Astra Child Theme:
-Download and install the [Astra Child theme](https://drive.google.com/file/d/12ybG2u1ZhYbVw2G49rS_DzBRiTvpXmA6/view?usp=drive_link) developed by the Center of Social Innovation Cyprus (CSICY). This Child Theme includes a custom code snippet to handle lesson recommendations for users.
+Download and install the [Astra Child theme](https://github.com/TeachSurfing/raise-clp/blob/main/wordpress-plugins/astra-child.zip) developed by the Center of Social Innovation Cyprus (CSICY). This Child Theme includes a custom code snippet to handle lesson recommendations for users.
 The theme is adding the code snippet shown below to the `astra-child\learnpress\loop\single-course\loop-section-item.php` file:
 ```php
 // User Recommendation changes START
@@ -50,7 +50,7 @@ Ensure that both the Astra theme and the custom Astra Child Theme are installed 
 10. Add a “Paperform block” by clicking on the plus sign on the top right corner of the page.
 <kbd>![setup-wordpress-step-10](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/setup-wordpress-step-10.png)</kbd>
 
-11. In the Form URL field, add the “Customize URL” of your Paperform questionnaire that you configured in the [Setup Paperform](https://docs.google.com/document/d/1vyKJlg2J8RaO1CpFdnSAkDhAJqbJXk5Fbdz7UClzZxA/edit#heading=h.hp240bfzrl7w).
+11. In the Form URL field, add the “Customize URL” of your Paperform questionnaire that you configured in the [Step 1: Setup Paperform](https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-1:-Setup-Paperform).
 <kbd>![setup-wordpress-step-11](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/setup-wordpress-step-11.png)</kbd>
 
 12. Now click on publish. The default path generated for your page is called "questionnaire-demo”. You will need it in the next steps.
