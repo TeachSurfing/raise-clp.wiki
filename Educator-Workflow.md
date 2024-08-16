@@ -33,3 +33,4 @@ Here is an example of a Questions to Rules Mapping table for our example course:
     * Start Implementing: Begin inputting your questions and logic into the Paperform survey.
 
 By following these steps, you will efficiently create a custom planner questionnaire tailored to your course requirements.
+
