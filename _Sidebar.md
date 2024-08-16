@@ -10,9 +10,12 @@
 * [CLP Tool (Core Service)](https://github.com/TeachSurfing/raise-clp/wiki/02:-Technical-Overview#clp-tool-core-service)
 * [Questionnaire (Paperform)](https://github.com/TeachSurfing/raise-clp/wiki/02:-Technical-Overview#questionnaire-paperform)
 * [Online Course (LearnPress)](https://github.com/TeachSurfing/raise-clp/wiki/02:-Technical-Overview#online-course-learnpress)
+## Administrator Workflow
 * [Step 1 Setup Paperform][Setup-Paperform]
 * [Step 2 Setup Wordpress/Learnpress][Setup-Wordpress-Learnpress]
 * [Step 3 Setup CLP Tool][Setup-CLP-Tool]
+## [Educators Workflow](https://github.com/TeachSurfing/raise-clp/wiki/03:-Educator-Workflow)
+## [Students Workflow](https://github.com/TeachSurfing/raise-clp/wiki/03:-Student-Workflow)
 
 
 [home]: https://github.com/TeachSurfing/raise-clp/wiki
