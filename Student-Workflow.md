@@ -1,0 +1,16 @@
+In this section, we will guide you through the steps a student will take while using the Custom Learning Planner (CLP) Tool. 
+
+# Step 1: Register and Login to the online course
+Students log in to the e-learning platform, which has been set up by your Administrator according to the "[CLP Tool Technical Setup - Administrator's Guide](https://docs.google.com/document/d/1vyKJlg2J8RaO1CpFdnSAkDhAJqbJXk5Fbdz7UClzZxA/edit)," and begin the online course.
+
+# Step 2: Fill in and submit the questionnaire
+In the first unit, students are asked to fill in a questionnaire to receive a Custom Learning Plan. 
+When they click on the survey link, the Paperform will open inside the course, allowing them to start answering the questions and submit the questionnaire. The submitted survey, along with user information, is sent by Paperform to the CLP Tool.
+For example, let's assume students answer the question for Chapter A correctly and for Chapter B incorrectly (see the screenshot below).
+
+# Step 3: View recommended content in the online course 
+The CLP Tool checks the rules defined in the ”Learning Planner” for the course, generates the Custom Learning Plan, and sends it back to the online course. After submitting their questionnaire, students are redirected to the course content view. In the left column, they will see the chapters they can skip marked as “optional.” In our example, Chapter A is set as optional because the student answered the question for this chapter correctly. (see the screenshot below) 
+
+# Step 4: Receive and email with the Custom Learning Plan
+Additionally, students will receive an email with their Custom Learning Plan, including information on which content or assignments they can skip.
+By following these steps, students can efficiently navigate the online course with a personalized learning plan tailored to their individual needs and knowledge levels.
