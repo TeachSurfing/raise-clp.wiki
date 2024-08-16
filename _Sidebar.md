@@ -11,6 +11,7 @@
 * [Questionnaire (Paperform)](https://github.com/TeachSurfing/raise-clp/wiki/02:-Technical-Overview#questionnaire-paperform)
 * [Online Course (LearnPress)](https://github.com/TeachSurfing/raise-clp/wiki/02:-Technical-Overview#online-course-learnpress)
 ## Administrator Workflow
+* [Requirement - Deploy CLP Tool](https://github.com/TeachSurfing/raise-clp/wiki/02:-Technical-Overview#requirement---deploy-clp-tool)
 * [Step 1 Setup Paperform][Setup-Paperform]
 * [Step 2 Setup Wordpress/Learnpress][Setup-Wordpress-Learnpress]
 * [Step 3 Setup CLP Tool][Setup-CLP-Tool]
