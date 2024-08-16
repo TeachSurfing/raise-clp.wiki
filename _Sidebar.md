@@ -12,7 +12,7 @@
 
 [home]: https://github.com/TeachSurfing/raise-clp/wiki
 [home-1]: https://github.com/TeachSurfing/raise-clp/wiki#about-the-project
-[home-1]: https://github.com/TeachSurfing/raise-clp/wiki#how-it-works
+[home-2]: https://github.com/TeachSurfing/raise-clp/wiki#how-it-works
 [techdocs]: https://github.com/TeachSurfing/raise-clp/wiki/Technical-Overview
 [Roles-and-Responsibilities]: https://github.com/TeachSurfing/raise-clp/wiki/Roles-and-Responsibilities
 [Requirement]: https://github.com/TeachSurfing/raise-clp/wiki/Requirement-%E2%80%90-Deploy-CLP-Tool
