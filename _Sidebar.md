@@ -1,21 +1,23 @@
 # Table of Contents
 ## [How It Works][home]
-* [About the project][home-1]
-* [How It Works][home-2]
-## [Roles & Responsibilities][Roles-and-Responsibilities]
+* [About The Project](https://github.com/TeachSurfing/raise-clp/wiki#about-the-project)
+* [How It Works](https://github.com/TeachSurfing/raise-clp/wiki#how-it-works)
+## [Roles & Responsibilities][Roles]
+* [Role of the Administrator](https://github.com/TeachSurfing/raise-clp/wiki/01:-Roles-and-Responsibilities#role-of-the-administrator)
+* [Role of the Educators](https://github.com/TeachSurfing/raise-clp/wiki/01:-Roles-and-Responsibilities#role-of-the-educators)
+* [Role of the Students](https://github.com/TeachSurfing/raise-clp/wiki/01:-Roles-and-Responsibilities#role-of-the-students)
 ## [Technical Overview][techdocs]
-  * [Requirement][Requirement]
-  * [Step 1 Setup Paperform][Setup-Paperform]
-  * [Step 2 Setup Wordpress/Learnpress][Setup-Wordpress-Learnpress]
-  * [Step 3 Setup CLP Tool][Setup-CLP-Tool]
+* [CLP Tool (Core Service)](https://github.com/TeachSurfing/raise-clp/wiki/02:-Technical-Overview#clp-tool-core-service)
+* [Questionnaire (Paperform)](https://github.com/TeachSurfing/raise-clp/wiki/02:-Technical-Overview#questionnaire-paperform)
+* [Online Course (LearnPress)](https://github.com/TeachSurfing/raise-clp/wiki/02:-Technical-Overview#online-course-learnpress)
+* [Step 1 Setup Paperform][Setup-Paperform]
+* [Step 2 Setup Wordpress/Learnpress][Setup-Wordpress-Learnpress]
+* [Step 3 Setup CLP Tool][Setup-CLP-Tool]
 
 
 [home]: https://github.com/TeachSurfing/raise-clp/wiki
-[home-1]: https://github.com/TeachSurfing/raise-clp/wiki#about-the-project
-[home-2]: https://github.com/TeachSurfing/raise-clp/wiki#how-it-works
 [techdocs]: https://github.com/TeachSurfing/raise-clp/wiki/Technical-Overview
-[Roles-and-Responsibilities]: https://github.com/TeachSurfing/raise-clp/wiki/Roles-and-Responsibilities
-[Requirement]: https://github.com/TeachSurfing/raise-clp/wiki/Requirement-%E2%80%90-Deploy-CLP-Tool
-[Setup-Paperform]: https://github.com/TeachSurfing/raise-clp/wiki/Step-1-%E2%80%90-Setup-Paperform
-[Setup-Wordpress-Learnpress]: https://github.com/TeachSurfing/raise-clp/wiki/Step-2-%E2%80%90-Setup-Wordpress-Learnpress
-[Setup-CLP-Tool]: https://github.com/TeachSurfing/raise-clp/wiki/Step-3-%E2%80%90-Setup-CLP-Tool
+[Roles]: https://github.com/TeachSurfing/raise-clp/wiki/01:-Roles-and-Responsibilities
+[Setup-Paperform]: https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-1:-Setup-Paperform
+[Setup-Wordpress-Learnpress]: https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-2:-Setup-Wordpress-Learnpress
+[Setup-CLP-Tool]: https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-3:-Setup-CLP-Tool
