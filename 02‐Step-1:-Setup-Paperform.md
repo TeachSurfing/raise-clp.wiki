@@ -7,7 +7,7 @@
 
 <kbd>![setup-paperform-step-3](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/setup-paperform-step-3.png)</kbd>
 
-4. Now copy your Access Token to a safe place because you will need it when you set up the CLP Tool in [Setup CLP Tool](https://docs.google.com/document/d/1vyKJlg2J8RaO1CpFdnSAkDhAJqbJXk5Fbdz7UClzZxA/edit#heading=h.uzj0x8ieb2l8).
+4. Now copy your Access Token to a safe place because you will need it when you set up the CLP Tool in [Setup CLP Tool](https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-3:-Setup-CLP-Tool).
 
 5. Create a paper questionnaire and add the following 3 fields with "Question Type" hidden at the top of your questionnaire . These fields will be used by the CLP Tool to identify the user who completes the questionnaire  and communicate that to Learnpress.
 * "Email Hidden with pre-fill key= email
@@ -24,7 +24,7 @@
 
 <kbd>![setup-paperform-step-8](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/setup-paperform-step-8.png)</kbd>
 
-After the Administrator sets up the questionnaire, the Educator can start adding their questions following the guidance provided in Once the administrator has set up the questionnaire, the educator can begin adding questions, following the instructions in the [CLP Tool Handbook - Educator Guide](https://docs.google.com/document/d/18Xhye24YIlAHGWjtl9IdIn3HqHXvdE-KifOL0yEhpts/edit).
+After the Administrator sets up the questionnaire, the Educator can start adding their questions following the guidance provided in Once the administrator has set up the questionnaire, the educator can begin adding questions, following the instructions in the [CLP Tool Handbook - Educator Guide](https://github.com/TeachSurfing/raise-clp/wiki/01:-Roles-and-Responsibilities#role-of-the-educators).
 
 
 
