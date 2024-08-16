@@ -70,8 +70,9 @@ Consider these hints when setting up your rules for question types Matrix, Sorti
 
 By following these simplified steps, you can effectively create and manage your learning planner in the CLP tool, making the learning experience more personalized and effective for your students.
 
+# Example rules
+Let's take a look at our example rule mapping for the course on “Social media marketing for event promotion”, and elaborate how we implement each of the rules in the CLP tool:
 
-
-
+Chapter A rule mapping:
 
 
