@@ -1,0 +1,1 @@
+![partners](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/footer-clp-wiki.png)
