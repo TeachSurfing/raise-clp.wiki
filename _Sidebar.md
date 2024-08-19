@@ -20,7 +20,7 @@
 
 
 [home]: https://github.com/TeachSurfing/raise-clp/wiki
-[techdocs]: https://github.com/TeachSurfing/raise-clp/wiki/Technical-Overview
+[techdocs]: https://github.com/TeachSurfing/raise-clp/wiki/02:-Technical-Overview
 [Roles]: https://github.com/TeachSurfing/raise-clp/wiki/01:-Roles-and-Responsibilities
 [Setup-Paperform]: https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-1:-Setup-Paperform
 [Setup-Wordpress-Learnpress]: https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-2:-Setup-Wordpress-Learnpress
