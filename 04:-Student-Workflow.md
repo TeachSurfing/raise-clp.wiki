@@ -1,4 +1,6 @@
-In this section, we will guide you through the steps a student will take while using the Custom Learning Planner (CLP) Tool. 
+On this page, we take a deep dive into the Student Journey of interacting with the CLP tool.
+
+<kbd>![Student Journey](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/Learner-workflow.png)</kbd>
 
 # Step 1: Register and Login to the online course
 Students log in to the e-learning platform, which has been set up by your Administrator according to the "[Step 2: Setup Wordpress Learnpress](https://github.com/TeachSurfing/raise-clp/wiki/02%E2%80%90Step-2:-Setup-Wordpress-Learnpress)," and begin the online course.
