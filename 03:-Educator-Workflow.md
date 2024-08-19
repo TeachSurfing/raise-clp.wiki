@@ -1,3 +1,7 @@
+On this page, we take a deep dive into the Educator Journey of interacting with the CLP tool.
+
+<kbd>![Educator Journey](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/Educator-workflow.png)</kbd>
+
 Before diving into the Educator Journey, it's important to ensure that all technical prerequisites are met. Administrators need to follow the technical guidelines to set up the necessary tools for educators. This includes configuring Paperform, LearnPress/WordPress, and the Custom Learning Planner (CLP) tool application. Detailed instructions for the technical setup and preparation are provided in the Administrator Workflow section of this wiki.
 
 # Step 1: Create an online course
