@@ -13,3 +13,8 @@ A key component of the CLP Tool is the "Learning Planner." It receives the cours
 
 ## Functionality
 Once the CLP Tool is set up and configured, students can enroll in a course, complete a survey, and immediately receive a Custom Learning Plan. This plan is displayed in their online course and also emailed to them. Additionally the Educator receives a copy of the questionnaire results and the recommended Custom Learning Plan, enabling them to monitor and assess the effectiveness of the personalized learning experience provided to the learner.
+
+## Technical Overview & Users Journey diagram
+This diagram shows the technical overview and user interaction with the CLP tool. This diagram is explained in detail on the [Technical Overview](https://github.com/TeachSurfing/raise-clp/wiki/02:-Technical-Overview) page, and you can read more about the users interaction at [Educator Workflow](https://github.com/TeachSurfing/raise-clp/wiki/03:-Educator-Workflow) and [Student Workflow](https://github.com/TeachSurfing/raise-clp/wiki/04:-Student-Workflow) pages. 
+
+<kbd>![Technical-overview](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/CLP-Tool-Technical-Overview.png)</kbd>
