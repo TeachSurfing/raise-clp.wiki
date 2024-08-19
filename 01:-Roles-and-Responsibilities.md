@@ -17,7 +17,7 @@ In this document, "Educators" refers to teachers or educational coaches in onlin
 2. Define the questions and rules, and implement them in Paperform.
 3. Create a Learning Planner in the Custom Learning Planner Tool (CLP Tool).
 
-![Educator Journey](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/Educator-workflow.png)
+<kbd>![Educator Journey](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/Educator-workflow.png)</kbd>
 
 These steps are further explained in the ["03: Educator Workflow](https://github.com/TeachSurfing/raise-clp/wiki/03:-Educator-Workflow)" section.
 
@@ -30,6 +30,6 @@ In this document, "Students" are the end users of the Custom Learning Plan. The 
 3. Identify Optional Content: Students see certain units marked as "optional" in the course view, allowing them to skip content based on their Custom Learning Plan.
 4. Receive an Email with the Custom Learning Plan: Students receive an email detailing their personalized educational pathway, confirming the tailored structure and objectives.
 
-![Student Journey](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/Learner-workflow.png)
+<kbd>![Student Journey](https://github.com/TeachSurfing/raise-clp/blob/main/wiki-images/Learner-workflow.png)</kbd>
 
 These steps are explained in the [04: Students Workflow](https://github.com/TeachSurfing/raise-clp/wiki/04:-Student-Workflow) section.
