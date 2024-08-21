@@ -17,6 +17,7 @@
 * [Step 3 Setup CLP Tool][Setup-CLP-Tool]
 ## [Educators Workflow](https://github.com/TeachSurfing/raise-clp/wiki/03:-Educator-Workflow)
 ## [Students Workflow](https://github.com/TeachSurfing/raise-clp/wiki/04:-Student-Workflow)
+## [Features Overview](https://github.com/TeachSurfing/raise-clp/wiki/Features-Overview)
 
 
 [home]: https://github.com/TeachSurfing/raise-clp/wiki
