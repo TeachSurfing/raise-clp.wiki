@@ -17,7 +17,7 @@ Welcome to the first step of using the Custom Learning Planner tool designed for
 In this step, you will learn how to prepare a custom planner questionnaire using Paperform. This involves reviewing guidelines, drafting your questions, and implementing them in the Paperform tool. Follow these sub-steps to ensure a well-structured and effective questionnaire.
 
 Sub-Steps:
-1. Review the Guide: Begin by reading our presentation on [How to Create a Questionnaire](https://drive.google.com/drive/folders/1WMWjfiWtEH1dqSNi_JTETvStPyRBFMvo). This guide offers valuable tips and best practices for designing your questions and questionnaire logic.
+1. Review the Guide: Begin by reading our presentation prepared by Nele Rohde from PHH on [How to Create a Questionnaire](https://drive.google.com/file/d/11TuZez0zJ9H7zt3rpmrLyvxskkVqlf8s/view?usp=sharing). This guide offers valuable tips and best practices for designing your questions and questionnaire logic.
 
 2. Develop your questions and determine the logic that best suits your needs. Let’s assume we have an online course titled "Social Media Marketing for Event Promotion" with two chapters: “Chapter A: Learn how to use social media” and “Chapter B: Learn how to promote an event.” For each chapter, create specific questions and set rules and question types to determine which chapter the learner can skip based on their previous knowledge and expertise.
 Here is an example of a Questions to Rules Mapping table for our example course:
